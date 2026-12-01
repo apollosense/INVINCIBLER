@@ -15,3 +15,5 @@ site: https://apollosense.github.io/INVINCIBLER/
 fan made, not official. not connected to amazon, skybound or image comics.
 
 made by apollosense. also check my [megumi text generator](https://apollosense.github.io/megumi-meme-generator/)
+
+© 2026 apollosense, all rights reserved for the site and its code. invincible belongs to its owners, see LICENSE.
